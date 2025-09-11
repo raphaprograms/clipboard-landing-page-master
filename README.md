@@ -1,3 +1,7 @@
+# My Approach, Challenges and Reflection
+
+This was quite the project, especially without the Figma file. I spent a long time working with bootstrap trying to figure out the best approach for each section. I decided to avoid custom CSS for as long as possible only resorting to it when it was absolutely neccesssary. This was not the best for speed ofcompletion but it did allow me to become much more familiar with bootstrap and some of its quirks. I think I did as good a job as I could, this being my first time using bootstap to this in-depth a level. I certainly prefer tailwaind but it was still a great exprience to learn about bootstrap. Major challenges I faced were spacing and margins, for instance I did not know the container-fluid class adds an auto-margin, that threw me off for a while. Many small things like that made this daunting. But the point of choosing this project was to challenge myself toget more familiar with bootstrap. I did that, so hopefully the effort is reflected in the outcome of this project. Also, a challenge I did not overcome was making the buttons active on click, I was able to do so with the links but not the buttons, I couldn't quite figure out why? 
+
 # Frontend Mentor - Clipboard landing page
 
 ![Design preview for the Clipboard landing page coding challenge](preview.jpg)
