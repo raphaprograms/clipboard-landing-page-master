@@ -13,85 +13,95 @@
 
   <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
   <style>
-
+  
   </style>
 </head>
-<body class="container">
-  <header class="row container">
+<body class="container-fluid vh-100">
+  <header class="d-flex">
     <section class="col-sm mb-3 mb-sm-0">
-      <div class="card text-bg-light">
-        <img src="images/bg-header-desktop.png" alt="Light white and gray header banner.">
-        <div class="card-image-overlay">
+      <div class="card text-bg-light border-0">
+        <img class="card-img" src="images/bg-header-desktop.png" alt="Light white and gray header banner.">
+        <div class="card-img-overlay d-flex flex-column justify-content-around align-items-center">
           <img src="images/logo.svg" alt="c inside a circle logo.">
-          <h1 class="card-title">A history of everything you copy</h1>
-          <p class="card-text">Clipboard allows you to track and organize everything you 
-            copy. Instantly access your clipboard on all your devices.</p>
-          <a href="#" class="btn btn-primary">Download for iOS</a>
-          <a href="#" class="btn btn-primary">Download for Mac</a>
         </div>
+      </div>
+      <div class="d-flex flex-column justify-content-center align-items-center">
+        <h1 class="">A history of everything you copy</h1>
+          <p class="">Clipboard allows you to track and organize everything you 
+            copy. Instantly access your clipboard on all your devices.</p>
+          <div style="grid-template-columns: 1fr 1fr;" class="d-grid gap-3">
+            <a href="#" class="btn btn-primary">Download for iOS</a>
+            <a href="#" class="btn btn-primary">Download for Mac</a>
+          </div>
       </div>
     </section>
   </header>
-  <main class="row container">
-    <section class="row container">
-      <h5 class="card-title">Keep track of your snippets</h5>
-      <p class="card-text">Clipboard instantly stores any item you copy in the cloud, 
+  <main class="d-flex flex-column justify-content-center align-items-center">
+    <section class="d-flex flex-column justify-content-center align-items-center">
+      <h5 class="">Keep track of your snippets</h5>
+      <p class="">Clipboard instantly stores any item you copy in the cloud, 
         meaning you can access your snippets immediately on all your 
         devices. Our Mac and iOS apps will help you organize everything.</p>
     </section>
-    <section class="row container">
+    <section class="d-flex justify-content-between align-items-center">
+
       <img src="images/image-computer.png" alt="Mac monitor with image on background.">
-      <div>
-        <div>
-          <h5 class="card-title">Quick Search</h5>
-          <p class="card-text">Easily search your snippets by content, category, web address, application, and more.</p>
+
+      <div class="d-flex flex-column">
+
+        <div class="d-flex flex-column justify-content-center align-items-center">
+          <h5 class="">Quick Search</h5>
+          <p class="">Easily search your snippets by content, category, web address, application, and more.</p>
         </div>
-        <div>
-          <h5 class="card-title">iCloud Sync</h5>
-          <p class="card-text">Instantly saves and syncs snippets across all your devices.</p>
+
+        <div class="d-flex flex-column justify-content-center align-items-center">
+          <h5 class="">iCloud Sync</h5>
+          <p class="">Instantly saves and syncs snippets across all your devices.</p>
         </div>
-        <div>
-          <h5 class="card-title">Complete History</h5>
-          <p class="card-text">Retrieve any snippets from the first moment you started using the app.</p>
+
+        <div class="d-flex flex-column justify-content-center align-items-center">
+          <h5 class="">Complete History</h5>
+          <p class="">Retrieve any snippets from the first moment you started using the app.</p>
         </div>
+
       </div>
     </section>
-    <section class="row container">
-      <h5 class="card-title">Access Clipboard anywhere</h5>
-      <p class="card-text">Whether you’re on the go, or at your computer, you can access all your Clipboard 
+    <section class="d-flex flex-column justify-content-center align-items-center">
+      <h5 class="">Access Clipboard anywhere</h5>
+      <p class="">Whether you’re on the go, or at your computer, you can access all your Clipboard 
   snippets in a few simple clicks.</p>
     </section>
-    <section class="row container">
+    <section class="">
       <img src="images/image-devices.png" alt="Devices with a background.">
     </section>
-    <section class="row container">
-      <h5 class="card-title">Supercharge your workflow</h5>
-      <p class="card-text">We’ve got the tools to boost your productivity.</p>
+    <section class="d-flex flex-column justify-content-center align-items-center">
+      <h5 class="">Supercharge your workflow</h5>
+      <p class="">We’ve got the tools to boost your productivity.</p>
     </section>
-    <section class="row container">
-      <div class="card">
-        <div class="card-body">
-          <img src="images/icon-blacklist.svg" alt="List icon.">
-          <h6 class="card-title">Create blacklists</h6>
-          <p class="card-text">Ensure sensitive information never makes its way to your clipboard by excluding certain sources.</p>
+    <section class="d-flex justify-content-around">
+      <div class="card border-0">
+        <div class="card-body d-flex flex-column justify-content-around align-items-center">
+          <img class="m-4" src="images/icon-blacklist.svg" alt="List icon.">
+          <h6 class="m-4">Create blacklists</h6>
+          <p class="m-4">Ensure sensitive information never makes its way to your clipboard by excluding certain sources.</p>
         </div>
       </div>
-      <div class="card">
-        <div class="card-body">
-          <img src="/images/icon-text.svg" alt="Letter A text icon.">
-          <h6 class="card-title">Plain text snippets</h6>
-          <p class="card-text">Remove unwanted formatting from copied text for a consistent look.</p>
+      <div class="card border-0">
+        <div class="card-body d-flex flex-column justify-content-around align-items-center">
+          <img class="m-4" src="images/icon-text.svg" alt="Letter A text icon.">
+          <h6 class="m-4">Plain text snippets</h6>
+          <p class="m-4">Remove unwanted formatting from copied text for a consistent look.</p>
         </div>
       </div>
-      <div class="card">
-        <div class="card-body">
-          <img src="images/icon-preview.svg" alt="Eye icon.">
-          <h6 class="card-title">Sneak preview</h6>
-          <p class="card-text">Quick preview of all snippets on your Clipboard for easy access.</p>
+      <div class="card border-0">
+        <div class="card-body d-flex flex-column justify-content-around align-items-center">
+          <img class="m-4" src="images/icon-preview.svg" alt="Eye icon.">
+          <h6 class="m-4">Sneak preview</h6>
+          <p class="m-4">Quick preview of all snippets on your Clipboard for easy access.</p>
         </div>
       </div>
     </section>
-    <section class="row container">
+    <section style="grid-template-columns: 1fr 1fr 1fr 1fr 1fr;" class="d-grid column-gap-5">
       <img src="images/logo-google.png" alt="Google logo.">
       <img src="images/logo-ibm.png" alt="IBM logo.">
       <img src="images/logo-vector-graphics.png" alt="Microsoft logo.">
@@ -99,35 +109,39 @@
       <img src="images/logo-vector-graphics.png" alt="Vector Graphis logo.">
     </section>
     <section class="row container">
-      <div class="card">
-        <div class="card-body">
-          <h5 class="card-title"> Clipboard for iOS and Mac OS</h5>
-          <p class="card-text">Available for free on the App Store. Download for Mac or iOS, sync with iCloud 
+      <div class="card border-0">
+        <div class="d-flex flex-column justify-content-center align-items-center">
+          <h5 class=""> Clipboard for iOS and Mac OS</h5>
+          <p class="">Available for free on the App Store. Download for Mac or iOS, sync with iCloud 
             and you’re ready to start adding to your clipboard.</p>
-          <a href="#" class="btn btn-primary">Download for iOS</a>
-          <a href="#" class="btn btn-primary">Download for Mac</a>
+          <div style="grid-template-columns: 1fr 1fr;" class="d-grid gap-3">
+            <a href="#" class="btn btn-primary">Download for iOS</a>
+            <a href="#" class="btn btn-primary">Download for Mac</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
-  <footer class="row container">
-    <section class="col-sm mb-3 mb-sm-0">
-      <div class="">
-        <div class="">
-          <img src="images/logo.svg" alt="c inside a circle logo.">
-          <div>
-            <p><a class="link-opacity-75" href="#">FAQs</a></p>
-            <p><a class="link-opacity-75" href="#">Contact US</a></p>
-            <p><a class="link-opacity-75" href="#">Privacy Policy</a></p>
-            <p><a class="link-opacity-75" href="#">Press Kit</a></p>
-            <p><a class="link-opacity-75" href="#">Install Guide</a></p>
+  <footer class="container-fluid text-center border">
+    <section class="row border">
+      <div class="row container d-flex justify-content-center align-items-center">
+          <div style="height: 100%;" class="col-2 d-flex justify-content-center align-items-center">
+            <img class="h-25 w-auto m-2" src="images/logo.svg" alt="c inside a circle logo.">
           </div>
-          <div>
-            <img src="images/icon-facebook.svg" alt="Facebook logo.">
-            <img src="images/icon-twitter.svg" alt="Twitter logo.">
-            <img src="images/icon-instagram.svg" alt="Instgram logo.">
+          <div class="col-7 d-flex justify-content-center align-items-center">
+            <div class="row text-start">
+              <p class="col-4"><a class="link-opacity-75" href="#">FAQs</a></p>
+              <p class="col-4"><a class="link-opacity-75" href="#">Contact US</a></p>
+              <p class="col-4"><a class="link-opacity-75" href="#">Privacy Policy</a></p>
+              <p class="col-4"><a class="link-opacity-75" href="#">Press Kit</a></p>
+              <p class="col-4"><a class="link-opacity-75" href="#">Install Guide</a></p>
+            </div>
           </div>
-        </div>
+          <div style="height: 100%;" class="col-3 d-flex justify-content-center align-items-center">
+            <img class="col-2 h-25 w-auto m-3" src="images/icon-facebook.svg" alt="Facebook logo.">
+            <img class="col-2 h-25 w-auto m-3" src="images/icon-twitter.svg" alt="Twitter logo.">
+            <img class="col-2 h-25 w-auto m-3" src="images/icon-instagram.svg" alt="Instgram logo.">
+          </div>
       </div>
     </section>
   </footer>
