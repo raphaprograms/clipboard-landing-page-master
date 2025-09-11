@@ -67,14 +67,22 @@
     a:active {
       color: hsl(171, 66%, 44%);;
     }
+
+    footer {
+      background-color: hsl(0, 0%, 96%);
+    }
     
-    
+    @media (min-width: 768px) {
+      .off-screen-left {
+        margin: -1rem;
+      }
+    }
 
   
   </style>
 </head>
 <body class="d-flex flex-column">
-  <header class="container-fluid text-center">
+  <header class="container-fluid text-center px-0">
     <section class="row">
       <div class="col-12">
         <img class="card-img" src="images/bg-header-desktop.png" alt="Light white and gray header banner.">
@@ -101,12 +109,11 @@
         devices. Our Mac and iOS apps will help you organize everything.</p>
     </section>
     <section class="row mt-4">
+      <img class="col-12 col-md-6 img-md-fluid off-screen-left" src="images/image-computer.png" alt="Mac monitor with image on background." style="object-fit: contain;">
 
-      <img src="images/image-computer.png" alt="Mac monitor with image on background.">
+      <div class="col-12 col-md-6 text-md-start">
 
-      <div class="col-12">
-
-        <div class="row">
+        <div class="row mt-4">
           <h5 class="col-12 fs-6 bai-jamjuree-semibold">Quick Search</h5>
           <p class="col-12 small-font bai-jamjuree-regular">Easily search your snippets by content, category, web address, application, and more.</p>
         </div>
@@ -136,21 +143,21 @@
       <p class="col-12 small-font bai-jamjuree-regular">We’ve got the tools to boost your productivity.</p>
     </section>
     <section class="row mt-4">
-      <div class="col-12 border-0">
+      <div class="col-12 col-md-4 border-0">
         <div class="card-body">
           <img class="mt-1" src="images/icon-blacklist.svg" alt="List icon.">
           <h6 class="medium-font bai-jamjuree-semibold">Create blacklists</h6>
           <p class="small-font bai-jamjuree-regular">Ensure sensitive information never makes its way to your clipboard by excluding certain sources.</p>
         </div>
       </div>
-      <div class="col-12 border-0">
+      <div class="col-12 col-md-4 border-0">
         <div class="card-body">
           <img class="mt-1" src="images/icon-text.svg" alt="Letter A text icon.">
           <h6 class="medium-font bai-jamjuree-semibold">Plain text snippets</h6>
           <p class="small-font bai-jamjuree-regular">Remove unwanted formatting from copied text for a consistent look.</p>
         </div>
       </div>
-      <div class="col-12 border-0">
+      <div class="col-12 col-md-4 border-0">
         <div class="card-body">
           <img class="mt-1" src="images/icon-preview.svg" alt="Eye icon.">
           <h6 class="medium-font bai-jamjuree-semibold">Sneak preview</h6>
@@ -158,12 +165,12 @@
         </div>
       </div>
     </section>
-    <section class="d-flex flex-column align-items-center mt-5">
-      <img class="w-50 m-2" src="images/logo-google.png" alt="Google logo.">
-      <img class="w-50 m-2" src="images/logo-ibm.png" alt="IBM logo.">
-      <img class="w-50 m-2" src="images/logo-vector-graphics.png" alt="Microsoft logo.">
-      <img class="w-50 m-2" src="images/logo-hp.png" alt="Hewlett Packard logo.">
-      <img class="w-50 m-2" src="images/logo-vector-graphics.png" alt="Vector Graphis logo.">
+    <section class="d-flex flex-column flex-md-row align-items-center mt-5">
+      <img class="w-25 m-2" src="images/logo-google.png" alt="Google logo.">
+      <img class="w-25 m-2" src="images/logo-ibm.png" alt="IBM logo.">
+      <img class="w-25 m-2" src="images/logo-microsoft.png" alt="Microsoft logo.">
+      <img class="w-25 m-2" src="images/logo-hp.png" alt="Hewlett Packard logo.">
+      <img class="w-25 m-2" src="images/logo-vector-graphics.png" alt="Vector Graphis logo.">
     </section>
     <section class="row mt-5">
         <div class="col-12">
@@ -179,12 +186,12 @@
     </section>
   </main>
   <footer class="container-fluid text-center mt-4">
-    <section class="row">
+    <section class="row mt-3">
       <div class="col-12">
           <div class="d-flex flex-column align-items-center" style="">
-            <img class="col-12 w-25 m-2" src="images/logo.svg" alt="c inside a circle logo.">
+            <img style="width: 1.1rem; height: auto;" class="col-12 m-2" src="images/logo.svg" alt="c inside a circle logo.">
           </div>
-          <div class="row mt-2">
+          <div class="row mt-1">
             <div class="col-12 d-flex flex-column align-items-center mt-2">
               <p class="col-4 small-font bai-jamjuree-regular"><a class="link-opacity-75" href="#">FAQs</a></p>
               <p class="col-4 small-font bai-jamjuree-regular"><a class="link-opacity-75" href="#">Contact US</a></p>
@@ -193,10 +200,10 @@
               <p class="col-4 small-font bai-jamjuree-regular"><a class="link-opacity-75" href="#">Install Guide</a></p>
             </div>
           </div>
-          <div class="row text-center d-flex justify-content-around mb-4" style="">
-            <img class="col-4 w-25" src="images/icon-facebook.svg" alt="Facebook logo.">
-            <img class="col-4 w-25" src="images/icon-twitter.svg" alt="Twitter logo.">
-            <img class="col-4 w-25" src="images/icon-instagram.svg" alt="Instgram logo.">
+          <div class="d-flex justify-content-around align-items-center mb-4" style="width: 100vw; align-self:center;">
+            <img class="" src="images/icon-facebook.svg" alt="Facebook logo.">
+            <img class="" src="images/icon-twitter.svg" alt="Twitter logo.">
+            <img class="" src="images/icon-instagram.svg" alt="Instgram logo.">
           </div>
       </div>
     </section>
